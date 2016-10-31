@@ -1,1 +1,1 @@
-大四写的练手的小项目，用c语言实现了一个命令行聊天室。
+It was coded in college time about at 2013, code style is shit. But still good memory for me. 
